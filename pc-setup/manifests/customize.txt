@@ -1,0 +1,5 @@
+# Профиль customize — пользовательские скрипты, fastfetch, shell и git.
+dotfiles-bin
+fastfetch-config
+shell-config
+git-config

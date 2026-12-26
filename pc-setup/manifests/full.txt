@@ -1,0 +1,36 @@
+# Профиль full — всё не-игровое ПО и настройки (используется по умолчанию).
+# Формат: один ID рецепта в строке; # — комментарий. Порядок строк = порядок установки.
+
+# Браузеры
+snap-chromium
+snap-firefox
+
+# Разработка
+snap-code
+apt-dev-base
+webstorm
+rustup
+starship
+opencode
+kilo-desktop
+ppa-fastfetch
+vscode-extensions
+
+# Медиа и приложения рабочего стола
+apt-media
+yandexmusic
+snap-discord
+snap-telegram
+snap-store
+apt-desktop-tools
+gnome-extension-easyscreencast
+
+# Системные мелочи
+keyswitch
+apt-ru-locale
+
+# Пользовательские настройки
+dotfiles-bin
+fastfetch-config
+shell-config
+git-config

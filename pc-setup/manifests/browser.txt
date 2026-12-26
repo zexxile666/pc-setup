@@ -1,0 +1,3 @@
+# Профиль browser — только браузеры.
+snap-chromium
+snap-firefox

@@ -1,0 +1,19 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WebStorm
+GenericName=JavaScript and TypeScript IDE
+Comment=Professional IDE for JavaScript and TypeScript development
+Exec=@HOME@/.local/opt/webstorm/bin/webstorm %f
+Icon=webstorm
+Terminal=false
+Categories=Development;IDE;
+Keywords=JavaScript;TypeScript;HTML;CSS;React;Node.js;Web;IDE;JetBrains;
+StartupNotify=true
+StartupWMClass=jetbrains-webstorm
+SingleMainWindow=true
+Actions=NewWindow;
+
+[Desktop Action NewWindow]
+Name=New Window
+Exec=@HOME@/.local/opt/webstorm/bin/webstorm

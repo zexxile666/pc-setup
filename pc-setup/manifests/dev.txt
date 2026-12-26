@@ -1,0 +1,11 @@
+# Профиль dev — инструменты разработчика.
+snap-code
+apt-dev-base
+webstorm
+rustup
+starship
+opencode
+kilo-desktop
+vscode-extensions
+git-config
+shell-config

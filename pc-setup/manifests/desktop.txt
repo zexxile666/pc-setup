@@ -1,0 +1,15 @@
+# Профиль desktop — приложения рабочего стола, медиа и расширение GNOME.
+snap-discord
+snap-telegram
+snap-store
+apt-media
+yandexmusic
+apt-desktop-tools
+gnome-extension-easyscreencast
+keyswitch
+apt-ru-locale
+ppa-fastfetch
+fastfetch-config
+dotfiles-bin
+shell-config
+git-config

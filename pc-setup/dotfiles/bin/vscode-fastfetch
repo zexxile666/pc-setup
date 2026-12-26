@@ -1,0 +1,30 @@
+#!/bin/bash
+
+frames=(
+'    ▄████▄
+   ██    ██
+   ██    ██
+    ▀████▀'
+
+'     ▄██▄
+   ▄██  ██▄
+   ▀██  ██▀
+     ▀██▀'
+
+'    ▄████▄
+   ██    ██
+   ██    ██
+    ▀████▀'
+)
+
+for frame in "${frames[@]}"; do
+    clear
+    printf '\033[1;38;5;39m'
+    echo "$frame"
+    printf '\033[0m'
+    echo
+    echo "      zexxile"
+    sleep 0.2
+done
+
+fastfetch
